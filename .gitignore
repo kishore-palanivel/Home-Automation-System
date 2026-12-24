@@ -1,0 +1,11 @@
+# Private credentials and device-specific Arduino Cloud configuration
+secrets.h
+arduino_secrets.h
+thingProperties.h
+.env
+.env.*
+!.env.example
+
+# Build output
+build/
+.pio/
